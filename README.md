@@ -23,8 +23,7 @@ I am a results-driven **BSCS student** at **Lahore Garrison University**. I spec
 * 🤝 Communication & Collaboration.
 * 🚀 Adaptability & Initiative.
 
-## 📂 Featured Project
-### **[Personal Portfolio Website](https://alihaziqportfolio.netlify.app)**
+### **Personal Portfolio Website**
 * Designed and developed a fully responsive portfolio from scratch to showcase my projects and professional profile.
 * **Tech Stack:** HTML5, CSS3, JavaScript.
 * **Deployment:** Hosted on **Netlify**.
@@ -32,5 +31,5 @@ I am a results-driven **BSCS student** at **Lahore Garrison University**. I spec
 
 ## 📧 Connect with Me
 * **Email:** [chalihaziq@gmail.com](mailto:chalihaziq@gmail.com) 
-* **LinkedIn:** [linkedin.com/in/YOUR_LINKEDIN_ID](https://linkedin.com/in/YOUR_LINKEDIN_ID) 
+* **LinkedIn:** [linkedin.com/in/AliHaziq]( https://www.linkedin.com/in/ali-haziq-a70888312/) 
 * **Portfolio:** [alihaziqportfolio.netlify.app](https://alihaziqportfolio.netlify.app) 
