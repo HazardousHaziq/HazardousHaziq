@@ -1,35 +1,29 @@
 # Hi there, I'm Chaudhry Ali Haziq 
 
-### Computer Science Student | Web Developer | AI Enthusiast
+# Computer Science Student | Web Developer | AI Enthusiast
 I am a results-driven **BSCS student** at **Lahore Garrison University**. I specialize in building polished, high-performance front-end experiences and integrating cutting-edge AI tools to deliver real-world value
 
-## 🚀 About Me
+🚀 About Me
 * 🔭 I’m currently a **Management Lead** at the **LGU CS Society**, where I direct and mentor a team of 40+ students.
 * 💻 My technical focus is on **Front-End Development**, **Website Architecture**, and **Web Performance Optimization**.
 * 🧠 I am passionate about **Prompt Engineering** and **Workflow Automation** to enhance development efficiency.
 * 🌐 I have a strong background in managing large-scale technical events and cross-functional teams.
 
-## 🛠 Technical Skills
+# 🛠 Technical Skills
 ### **Languages & Front-End**
 * **Web:** HTML5, CSS3, JavaScript (ES6+), Responsive Design.
 * **Principles:** UI/UX Principles, Algorithm Design, Object-Oriented Programming.
 
-### **AI & Productivity**
+## **AI & Productivity**
 * **Tools:** AI Tools Integration, Prompt Engineering, Workflow Automation.
 * **Workflow:** Git, VS Code, Netlify, Modern Development Environments.
 
-### **Core Competencies**
+## **Core Competencies**
 * 🏆 Leadership & Team Management.
 * 🤝 Communication & Collaboration.
 * 🚀 Adaptability & Initiative.
-
-### **Personal Portfolio Website**
-* Designed and developed a fully responsive portfolio from scratch to showcase my projects and professional profile.
-* **Tech Stack:** HTML5, CSS3, JavaScript.
-* **Deployment:** Hosted on **Netlify**.
-* 🔗 **Live Link:** [alihaziqportfolio.netlify.app](https://alihaziqportfolio.netlify.app) 
-
+  
 ## 📧 Connect with Me
 * **Email:** [chalihaziq@gmail.com](mailto:chalihaziq@gmail.com) 
-* **LinkedIn:** [linkedin.com/in/AliHaziq]( https://www.linkedin.com/in/ali-haziq-a70888312/) 
+* **LinkedIn:** [linkedin.com/AliHaziq](https://www.linkedin.com/in/ali-haziq-a70888312/) 
 * **Portfolio:** [alihaziqportfolio.netlify.app](https://alihaziqportfolio.netlify.app) 
